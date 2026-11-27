@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "200688547484",
+    "project_id": "pam-push---jhunior",
+    "storage_bucket": "pam-push---jhunior.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:200688547484:android:c4d2b6d5ec6618b500df59",
+        "android_client_info": {
+          "package_name": "pe.edu.pam.jhunior.pushlab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0s_HFxj14GC_prxcN4mEz6BB3MwEl7KY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

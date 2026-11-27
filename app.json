@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Aviso de laboratorio",
+    "owner": "jhunior-cercado",
+    "slug": "aviso-laboratorio",
+    "version": "1.0.0",
+    "scheme": "aviso-laboratorio",
+    "android": {
+      "package": "pe.edu.pam.jhunior.pushlab",
+      "googleServicesFile": "./google-services.json"
+    },
+    "plugins": [
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "80ee7b8e-fa37-4b2c-b433-04ae9d31f435"
+      }
+    }
+  }
+}
